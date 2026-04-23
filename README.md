@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Darien 👋
 
-<!--
-**dabanks213-max/dabanks213-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I'm on a journey to become a **Cloud Engineer | Cloud Security Engineer | DevSecOps Engineer**.
+I build and document projects as I learn, with a focus on understanding concepts deeply — not just getting things to work.
 
-Here are some ideas to get you started:
+## 🛠️ What I'm Learning & Working With
+- ☁️ Cloud Platforms: AWS,
+- 🔐 Cloud Security & IAM
+- 🐧 Linux & Bash Scripting
+- 🐍 Python for Automation
+- 🐳 Docker & Containers
+- ⚙️ CI/CD Pipelines
+- 🏗️ Infrastructure as Code (Terraform)
+- 🔍 DevSecOps Practices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 My Portfolio Projects
+Each project in my repositories includes documentation explaining:
+- **What** the project does
+- **Why** I built it
+- **What I learned** from it
+
+> *I believe in learning by doing — and documenting every step of the way.*
+
+## 📫 Connect With Me
+- 📧 dabanks213@gmail.com
