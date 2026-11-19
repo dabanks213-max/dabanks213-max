@@ -15,12 +15,15 @@ I build and document projects as I learn, with a focus on understanding concepts
 - 🔍 DevSecOps Practices
 
 ## 📁 My Portfolio Projects
-Each project in my repositories includes documentation explaining:
-- **What** the project does
-- **Why** I built it
-- **What I learned** from it
+Each project repo documents **what** it does, **why** I built it, and **what I learned**.
+
+| Project | Focus |
+|---------|-------|
+| [devsecops-03-git](https://github.com/dabanks213-max/devsecops-03-git) | Git object model, PR workflow, branch protection, signed commits, secrets |
+| devsecops-02-linux *(coming soon)* | Linux internals, permissions, SELinux, system hardening |
 
 > *I believe in learning by doing — and documenting every step of the way.*
 
 ## 📫 Connect With Me
 - 📧 dabanks213@gmail.com
+- 💼 [LinkedIn](https://linkedin.com/in/darien-banks)
